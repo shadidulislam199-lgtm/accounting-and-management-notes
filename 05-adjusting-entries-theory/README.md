@@ -43,7 +43,11 @@ Expenses should be recorded in the same period as the revenue they help to earn.
 
 **Example:** A shop sells goods for Tk 10,000 in December. The salesman's commission of Tk 1,000 will be paid in January. The commission is recorded in December, because it helped to earn December's revenue.
 
-**Importance:** shows the correct profit, stops wrong profit or loss, makes financial statements correct.
+**Importance:**
+
+- It shows the correct profit
+- It prevents a wrong profit or loss
+- It makes the financial statements correct
 
 ## 5. Cash basis vs Accrual basis
 
@@ -73,15 +77,21 @@ Expenses should be recorded in the same period as the revenue they help to earn.
 
 ## 7. Short notes
 
+(Prepaid expenses, unearned revenues, accrued revenues and accrued expenses are explained in question 2.)
+
 **Depreciation:** The value of an asset goes down because of use and time.
 
 Example: A machine costs Tk 10,000 and will be used for 5 years. Yearly depreciation = 10,000 ÷ 5 = Tk 2,000
 
+<div align="center">
+
 | Account | Dr. (Tk) | Cr. (Tk) |
-|---|---:|---:|
-| Depreciation Expense | 2,000 | |
+|:---|---:|---:|
+| Depreciation Expense | 2,000 |  |
 | Accumulated Depreciation | | 2,000 |
 
-Book value = Cost - Accumulated depreciation
+</div>
+
+**Book value** = Cost - Accumulated depreciation
 
 **Contra asset:** It reduces the value of an asset and has a credit balance. Ex: Accumulated Depreciation
