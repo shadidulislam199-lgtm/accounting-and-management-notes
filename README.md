@@ -78,12 +78,13 @@ Syllabus topics that are covered in my class notes.
 
 | Syllabus Week | Topic | Covered |
 |---|---|---|
-| 01 | Accounting in Action | Meaning and activities of accounting, internal and external users, accounting equation, assets, monetary unit and economic entity assumptions, tabular analysis |
+| 01 | Accounting in Action | Meaning and activities of accounting, internal and external users, accounting equation, accounting principles, assets, monetary unit and economic entity assumptions, tabular analysis |
 | 03 | The Recording Process | Journal, ledger, trial balance |
 | 06 | Introduction to Management | Definition, characteristics, process and five resources of management, science or art |
 | 06 | Managers | Who is a manager, levels of management, responsibilities, managerial roles, manager vs non-manager |
 | 06 | Efficiency and Effectiveness | Efficiency vs effectiveness, four types of management situations, motivating vs leading |
 | 13 | Types of Plans | Strategic, tactical and operational plans |
+| 13 | Decision Making | 8 steps of the decision-making process |
 
 ### Covered After Midterm
 
