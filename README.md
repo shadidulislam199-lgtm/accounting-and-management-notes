@@ -22,10 +22,10 @@ Email: suptyjannat@bubt.edu.bd
 
 ## Text Books
 
-| Book | Authors |
-|---|---|
-| Accounting Principles, 14th ed. | Weygandt, Kimmel, Mitchell |
-| Management, 13th ed. | Robbins, Coulter |
+| Book | Authors | Official page |
+|---|---|---|
+| Accounting Principles, 14th ed. | Weygandt, Kimmel, Mitchell | [Wiley](https://www.wileyplus.com/accounting/weygandt-accounting-principles-14e-eprof20687/) |
+| Management, 13th ed. | Robbins, Coulter | [Pearson (newer 16th ed.)](https://www.pearson.com/subject-catalog/p/management/P200000010325/9780138090630) |
 
 ## Marks Distribution
 
