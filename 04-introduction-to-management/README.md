@@ -2,7 +2,7 @@
 
 [Back to main page](../README.md)
 
-(Labelled Chapter 03 in my mid notes)
+Chapter 03 in my midterm notes
 
 ## 1. Who is a manager?
 
@@ -11,6 +11,7 @@ A manager is a person who coordinates and supervises the work of others to achie
 ## 2. Describe the levels of management with example. ***
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#fff", "primaryTextColor": "#111", "primaryBorderColor": "#555", "lineColor": "#777"}}}%%
 flowchart TD
     A["Top managers"] --> B["Middle managers"] --> C["First-line managers"]
 ```
@@ -96,6 +97,7 @@ Management is the process of planning, organizing, leading and controlling resou
 ## 10. The process of management
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#fff", "primaryTextColor": "#111", "primaryBorderColor": "#555", "lineColor": "#777"}}}%%
 flowchart LR
     A["1. Planning"] --> B["2. Organizing"] --> C["3. Staffing"] --> D["4. Directing"] --> E["5. Coordinating"] --> F["6. Controlling"]
     F --> A
@@ -116,7 +118,18 @@ Controlling feeds back into planning, so the cycle starts again.
 
 ## 11. Characteristics of management
 
-Goal-oriented, universal, continuous process, group activity, intangible force, dynamic, multidisciplinary, social process, system of authority, distinct from ownership, integrative, both science and art
+1. **Goal-oriented:** all work aims at a goal
+2. **Universal:** every organization needs it
+3. **Continuous process:** it never stops
+4. **Group activity:** people work together
+5. **Intangible force:** it cannot be seen, only its results can
+6. **Dynamic:** it changes with the situation
+7. **Multidisciplinary:** it uses knowledge from many subjects
+8. **Social process:** it deals with people
+9. **System of authority:** there is a clear line of who gives orders
+10. **Distinct from ownership:** a manager does not have to be the owner
+11. **Integrative:** it brings people and resources together
+12. **Both science and art:** it needs knowledge and skill
 
 ## 12. Strategic, tactical and operational plans ***
 
