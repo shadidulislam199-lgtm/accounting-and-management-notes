@@ -20,6 +20,29 @@ Email: suptyjannat@bubt.edu.bd
 | Intake and Section | 53, Section 5 (Day) |
 | Student | Md. Sajidul Islam |
 
+## Notes
+
+Questions and answers from my class notes.
+
+### Before Midterm
+
+| No. | Topic |
+|---|---|
+| 01 | [Accounting Basics](01-accounting-basics/README.md) |
+| 02 | [Tabular Analysis](02-tabular-analysis/README.md) |
+| 03 | [Journal, Ledger, Trial Balance](03-journal-ledger-trial-balance/README.md) |
+| 04 | [Introduction to Management](04-introduction-to-management/README.md) |
+
+### After Midterm
+
+| No. | Topic |
+|---|---|
+| 05 | [Adjusting Entries: Theory](05-adjusting-entries-theory/README.md) |
+| 06 | [Adjusting Entries: Solved Problems](06-adjusting-entries-problems/README.md) |
+| 07 | [Financial Statements](07-financial-statements/README.md) |
+| 08 | [Management Yesterday and Today](08-management-yesterday-and-today/README.md) |
+| 09 | [Inventory Recording System](09-inventory-recording-system/README.md) |
+
 ## Text Books
 
 | Book | Authors | Official page |
