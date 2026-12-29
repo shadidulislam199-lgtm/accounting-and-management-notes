@@ -79,7 +79,7 @@ Syllabus topics that are covered in my class notes.
 | 01 | Accounting in Action | Meaning of accounting, users of accounting information, assumptions, accounting equation, transaction analysis (tabular analysis) |
 | 02 | Financial Statements | Income statement, owner's equity statement, balance sheet |
 | 03 | The Recording Process | Journal, ledger, trial balance |
-| 04 | Adjusting the Accounts | Accrual vs cash basis, revenue and expense recognition, types of adjusting entries, accruals, adjusted trial balance |
+| 04 | Adjusting the Accounts | Accrual vs cash basis, revenue and expense recognition, types of adjusting entries, prepayments, accruals, adjusted trial balance |
 | 06 | Introduction to Management | Definition, characteristics, science or art, process of management, manager vs non-manager, levels, efficiency and effectiveness, roles, motivating and leading |
 | 07 | Management Yesterday and Today | Industrial Revolution and management theory, scientific management (Taylor), Fayol's 14 principles |
 | 08 | Merchandising Operations | Perpetual and periodic systems, FOB and credit terms, sales returns and allowances, sales discounts, multiple-step income statement |
