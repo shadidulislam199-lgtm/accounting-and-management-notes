@@ -63,9 +63,9 @@ So, management theory was born to solve these problems.
 
 | Contributions | Criticisms |
 |---|---|
-| Science, not guess: Work by measuring | Workers like machines: Workers treated as machines |
-| More productivity: More work in less time | Feelings ignored: No care for workers' feelings |
-| Same tools: Everyone uses good tools | Boring work: Same job every day |
-| Proper training: Workers learn the best way | No unity of command: One worker, 8 bosses |
+| **Science, not guesswork:** work by measuring | **Workers like machines:** workers are treated as machines |
+| **More productivity:** more work in less time | **Feelings ignored:** no care for workers' feelings |
+| **Same tools:** everyone uses good tools | **Boring work:** the same job every day |
+| **Proper training:** workers learn the best way | **No unity of command:** one worker has 8 bosses |
 
 So, scientific management increased work, but ignored the human side.
