@@ -2,7 +2,7 @@
 
 [Back to main page](../README.md)
 
-Mid syllabus: definition 2 marks + tabular analysis 8 marks = 10 marks
+Midterm: definitions 2 marks + tabular analysis 8 marks = 10 marks
 
 ## Accounting
 
@@ -10,22 +10,29 @@ Accounting is an information system that identifies, records and communicates th
 
 ### Three activities of accounting
 
-1. **Identify:** identify the economic events
-2. **Record:** record the economic events
-3. **Communicate:** communicate accounting information to interested users
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#fff", "primaryTextColor": "#111", "primaryBorderColor": "#555", "lineColor": "#777"}}}%%
+flowchart LR
+    A["1. Identify"] --> B["2. Record"] --> C["3. Communicate"]
+```
+
+1. **Identify:** find the economic events of the business
+2. **Record:** write those events in the books of account
+3. **Communicate:** share the information with interested users
 
 ## Users of Accounting Information
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#fff", "primaryTextColor": "#111", "primaryBorderColor": "#555", "lineColor": "#777"}}}%%
 flowchart TD
-    A["Users of accounting information"] --> B["Internal users"]
-    A --> C["External users"]
+    A["Users of accounting information"] --> B["1. Internal users"]
+    A --> C["2. External users"]
 ```
 
 | Internal users | External users |
-|---|---|
-| People inside the organization | People outside the business |
-| Need it for decision making | Need accounting information |
+|:---|:---|
+| People inside the organization | People outside the organization |
+| Need the information to run the business and make decisions | Need the information to decide whether to invest or give credit |
 | Ex: Manager, Chairman | Ex: Investors, Creditors |
 
 ## The Accounting Equation
@@ -38,7 +45,7 @@ flowchart TD
 
 ### Assets
 
-Building, furniture, land, vehicles, cash, supplies, investment, machines, bank, office equipment, accounts receivable (যার কাছে টাকা পাবো)
+Assets are the things a business owns. Ex: building, furniture, land, vehicles, cash, supplies, investment, machines, bank, office equipment, accounts receivable <sub>(যার কাছে আমাদের টাকা পাওনা আছে)</sub>
 
 ## Monetary Unit vs Economic Entity Assumption
 
@@ -52,5 +59,5 @@ Building, furniture, land, vehicles, cash, supplies, investment, machines, bank,
 
 | Principle | Meaning | Example |
 |---|---|---|
-| Historical cost principle | Record an asset at the price paid for it | Land bought for Tk 5,00,000 stays at Tk 5,00,000 in the books |
+| Historical cost principle | Record an asset at the price paid for it | Land bought for Tk 500,000 stays at Tk 500,000 in the books |
 | Fair value principle | Report an asset at its present market value | Shares bought for Tk 1,000, now worth Tk 1,200, are shown at Tk 1,200 |
