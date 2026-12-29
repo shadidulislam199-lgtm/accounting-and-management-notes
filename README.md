@@ -74,12 +74,22 @@ Lecture plan from the Fall 2026 course outline.
 
 Syllabus topics that are covered in my class notes.
 
-| Week | Topic | Covered |
+### Covered Before Midterm
+
+| Syllabus Week | Topic | Covered |
 |---|---|---|
-| 01 | Accounting in Action | Meaning of accounting, users of accounting information, assumptions, accounting equation, transaction analysis (tabular analysis) |
-| 02 | Financial Statements | Income statement, owner's equity statement, balance sheet |
+| 01 | Accounting in Action | Meaning and activities of accounting, internal and external users, accounting equation, assets, monetary unit and economic entity assumptions, tabular analysis |
 | 03 | The Recording Process | Journal, ledger, trial balance |
+| 06 | Introduction to Management | Definition, characteristics, process and five resources of management, science or art |
+| 06 | Managers | Who is a manager, levels of management, responsibilities, managerial roles, manager vs non-manager |
+| 06 | Efficiency and Effectiveness | Efficiency vs effectiveness, four types of management situations, motivating vs leading |
+| 13 | Types of Plans | Strategic, tactical and operational plans |
+
+### Covered After Midterm
+
+| Syllabus Week | Topic | Covered |
+|---|---|---|
+| 02 | Financial Statements | Income statement, owner's equity statement, balance sheet |
 | 04 | Adjusting the Accounts | Accrual vs cash basis, revenue and expense recognition, types of adjusting entries, prepayments, accruals, adjusted trial balance |
-| 06 | Introduction to Management | Definition, characteristics, science or art, process of management, manager vs non-manager, levels, efficiency and effectiveness, roles, motivating and leading |
 | 07 | Management Yesterday and Today | Industrial Revolution and management theory, scientific management (Taylor), Fayol's 14 principles |
 | 08 | Merchandising Operations | Perpetual and periodic systems, FOB and credit terms, sales returns and allowances, sales discounts, multiple-step income statement |
